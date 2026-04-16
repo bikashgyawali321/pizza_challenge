@@ -1,0 +1,2 @@
+Part 1: Number of houses that receive at least one pizza: 2565
+Part 2: Number of houses that receive at least one pizza: 2639
